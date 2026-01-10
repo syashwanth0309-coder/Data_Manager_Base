@@ -1,23 +1,7 @@
 import json
 import os
 from models import FoodProduct, MedicineProduct
-
-
-# exceptions
-class ProductError(Exception):
-    pass
-
-
-class ProductNotFoundError(ProductError):
-    pass
-
-
-class InvalidPriceError(ProductError):
-    pass
-
-
-class InvalidProductTypeError(ProductError):
-    pass
+from exceptions import ProductError, ProductNotFoundError, InvalidProductTypeError, InvalidPriceError
 
 
 class ProductManager():
