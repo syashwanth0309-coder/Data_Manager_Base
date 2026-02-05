@@ -131,7 +131,7 @@ class ProductManager():
             product = self.find_by_code(code)
 
             print(product.display())
-            confirm = input("Are you sure? (y/n): ").lower()
+            confirm = input("Confirm deletion? (y/n): ").lower()
 
             if confirm == "y":
                 self.products.remove(product)
